@@ -210,18 +210,6 @@ Projeto desenvolvido durante meus estudos de Backend Python, aplicando conceitos
 - Construir um portfólio profissional sólido.
 - Iniciar minha carreira como desenvolvedor backend.
 
----
-
-
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NewEraM&show_icons=true&theme=dark&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NewEraM&layout=compact&theme=dark&hide_border=true" height="170"/>
-</p>
-
----
-
 ## 🔥 Sequência de Contribuições
 
 <p align="center">
