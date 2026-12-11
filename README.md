@@ -212,36 +212,38 @@ Projeto desenvolvido durante meus estudos de Backend Python, aplicando conceitos
 
 ---
 
+
 ## 📊 Estatísticas do GitHub
 
-\<p align="left">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=NewEraM&show_icons=true&theme=dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=NewEraM\&show_icons=true\&theme=dark\&hide_border=true)" height="170"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=NewEraM&layout=compact&theme=dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=NewEraM\&layout=compact\&theme=dark\&hide_border=true)" height="170"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=NewEraM&show_icons=true&theme=dark&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NewEraM&layout=compact&theme=dark&hide_border=true" height="170"/>
+</p>
 
 ---
 
 ## 🔥 Sequência de Contribuições
 
-\<p align="left">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=NewEraM&theme=dark&hide_border=true](https://streak-stats.demolab.com?user=NewEraM\&theme=dark\&hide_border=true)"/>
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=NewEraM&theme=dark&hide_border=true"/>
+</p>
 
 ---
 
 ## 🌐 Entre em Contato
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/NewEraM](https://github.com/NewEraM)">
-&#x20;   \<img src="[https://cdn.simpleicons.org/github/white](https://cdn.simpleicons.org/github/white)" width="40" title="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/guilherme-muniz-dev/](https://www.linkedin.com/in/guilherme-muniz-dev/)">
-&#x20;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg)" width="40" title="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:muniz_157\@outlook.com">
-&#x20;   \<img src="[https://cdn.simpleicons.org/maildotru/white](https://cdn.simpleicons.org/maildotru/white)" width="40" title="Email"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/NewEraM">
+    <img src="https://cdn.simpleicons.org/github/white" width="40" title="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/guilherme-muniz-dev/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" title="LinkedIn"/>
+  </a>
+  <a href="mailto:muniz_157@outlook.com">
+    <img src="https://cdn.simpleicons.org/maildotru/white" width="40" title="Email"/>
+  </a>
+</p>
+
 
 ---
 
