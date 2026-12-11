@@ -22,15 +22,9 @@ Lá você encontra meus projetos, habilidades, tecnologias e informações de co
 
 ## 🛠️ Linguagens e Ferramentas
 
-### 💻 Linguagens de Programação e Desenvolvimento Web
+### 💻 Linguagens de Programação
 
-\<p align="left">
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" width="50" title="Python"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" width="50" title="JavaScript"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg)" width="50" title="TypeScript"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" width="50" title="HTML5"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" width="50" title="CSS3"/>
-\</p>
+\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" width="50" title="Python"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" width="50" title="JavaScript"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg)" width="50" title="TypeScript"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" width="50" title="HTML5"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" width="50" title="CSS3"/> \</p>
 
 ### ⚙️ Frameworks e Bibliotecas
 
@@ -39,32 +33,17 @@ Lá você encontra meus projetos, habilidades, tecnologias e informações de co
 &#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg)" width="50" title="React"/>
 &#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg)" width="50" title="Next.js"/>
 &#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg)" width="50" title="Tailwind CSS"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pydantic/pydantic-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pydantic/pydantic-original.svg)" width="50" title="Pydantic"/>
 \</p>
 
-### 🔌 Backend, APIs e Bancos de Dados
+### 🔌 Backend e Bancos de Dados
 
-\<p align="left">
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" width="50" title="Python"/>
-&#x20; \<img src="[https://cdn.simpleicons.org/fastapi/009688](https://cdn.simpleicons.org/fastapi/009688)" width="50" title="FastAPI"/>
-&#x20; \<img src="[https://cdn.simpleicons.org/openapiinitiative/6BA539](https://cdn.simpleicons.org/openapiinitiative/6BA539)" width="50" title="OpenAPI"/>
-&#x20; \<img src="[https://cdn.simpleicons.org/sqlalchemy/D71F00](https://cdn.simpleicons.org/sqlalchemy/D71F00)" width="50" title="SQLAlchemy"/>
-&#x20; \<img src="[https://cdn.simpleicons.org/sqlite/003B57](https://cdn.simpleicons.org/sqlite/003B57)" width="50" title="SQLite"/>
-&#x20; \<img src="[https://cdn.simpleicons.org/redis/FF4438](https://cdn.simpleicons.org/redis/FF4438)" width="50" title="Redis"/>
-&#x20; \<img src="[https://cdn.simpleicons.org/stripe/635BFF](https://cdn.simpleicons.org/stripe/635BFF)" width="50" title="Stripe"/>
-\</p>
+\<p align="left">   \<img src="[https://cdn.simpleicons.org/fastapi/009688](https://cdn.simpleicons.org/fastapi/009688)" width="50" title="FastAPI"/>   \<img src="[https://cdn.simpleicons.org/openapiinitiative/6BA539](https://cdn.simpleicons.org/openapiinitiative/6BA539)" width="50" title="OpenAPI"/>   \<img src="[https://cdn.simpleicons.org/sqlalchemy/D71F00](https://cdn.simpleicons.org/sqlalchemy/D71F00)" width="50" title="SQLAlchemy"/>   \<img src="[https://cdn.simpleicons.org/sqlite/003B57](https://cdn.simpleicons.org/sqlite/003B57)" width="50" title="SQLite"/>   \<img src="[https://cdn.simpleicons.org/redis/FF4438](https://cdn.simpleicons.org/redis/FF4438)" width="50" title="Redis"/>   \<img src="[https://cdn.simpleicons.org/stripe/635BFF](https://cdn.simpleicons.org/stripe/635BFF)" width="50" title="Stripe"/> \</p>
 
-### ☁️ DevOps, Containers e Infraestrutura
+### ☁️ DevOps e Infraestrutura
 
-\<p align="left">
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg)" width="50" title="Docker"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg)" width="50" title="Kubernetes"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg)" width="50" title="Bash"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/podman/podman-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/podman/podman-original.svg)" width="50" title="Podman"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg)" width="50" title="Vercel"/>
-\</p>
+\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg)" width="50" title="Docker"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg)" width="50" title="Kubernetes"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg)" width="50" title="Bash"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/podman/podman-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/podman/podman-original.svg)" width="50" title="Podman"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg)" width="50" title="Vercel"/> \</p>
 
-### 🔧 Ferramentas e Controle de Versão
+### 🔧 Ferramentas
 
 \<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" width="50" title="Git"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" width="50" title="GitHub"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg)" width="50" title="VS Code"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg)" width="50" title="Node.js"/> \</p>
 
